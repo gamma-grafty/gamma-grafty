@@ -5,8 +5,6 @@
 <img width="380" height="300" alt="image" src="https://github.com/user-attachments/assets/07a4a7d1-e84e-41fe-887e-8d5b6717c3c0" />
  <br>
  <br>
- 
-<div align="center">
 <img width="150" height="100" alt="Sin título (1)" src="https://github.com/user-attachments/assets/b791d52a-76f2-4e5d-9492-0fc68f66c675" />
   <br>
   <br>
