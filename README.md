@@ -5,7 +5,7 @@ wip
  <br>
  
  <div align="center">
-<img width="735" height="490" alt="WhatsApp Image 2026-12-15 at 19 42 25" src="https://github.com/user-attachments/assets/ae77e2c4-9e1a-402b-9ca7-1e486485f41e" />
+<img width="200" height="200" alt="WhatsApp Image 2026-12-15 at 19 42 25" src="https://github.com/user-attachments/assets/ae77e2c4-9e1a-402b-9ca7-1e486485f41e" />
 
   <br>
   <br>
