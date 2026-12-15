@@ -8,5 +8,5 @@
 <img width="200" height="100" alt="Sin título (1)" src="https://github.com/user-attachments/assets/b791d52a-76f2-4e5d-9492-0fc68f66c675" />
   <br>
   <br>
-<img width="768" height="343" alt="blue (1)" src="https://github.com/user-attachments/assets/e89d3346-6fa1-4aa1-b9b2-8343059aa3c1" />
+<img width="500" height="200" alt="blue (1)" src="https://github.com/user-attachments/assets/e89d3346-6fa1-4aa1-b9b2-8343059aa3c1" />
  
